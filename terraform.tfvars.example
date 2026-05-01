@@ -1,0 +1,37 @@
+# Development Environment Configuration
+# Copy this file to terraform.tfvars and update with your values
+
+# Azure Configuration
+subscription_id = "your-azure-subscription-id"
+tenant_id       = "your-azure-tenant-id"
+location        = "Central US"
+
+
+
+# Container App Configuration
+queue_wrapper_api_image = "mcr.microsoft.com/azuredocs/containerapps-helloworld:latest"
+
+# Database Configuration
+# Generate a secure password externally and store it here
+# Example: openssl rand -base64 32
+postgresql_admin_password = "GENERATE_SECURE_PASSWORD_HERE"
+
+# Governance Configuration (for Key Vault module)
+entity            = "Your Organization"
+department        = "IT"
+audience          = "Internal"
+technical_contact = "devops@yourcompany.com"
+business_contact  = "business@yourcompany.com"
+
+# Resource Group Configuration (for Resource Group module)
+resource_group_lock       = true
+resource_group_lock_level = "CanNotDelete"
+
+# VPN Configuration (optional)
+enable_vpn_gateway = false
+# vpn_shared_key = "your-secure-vpn-key"
+
+# Security Note: 
+# - Keep this file out of version control (.gitignore should include *.tfvars)
+# - Generate passwords externally for better security
+# - Store this file securely and restrict access 

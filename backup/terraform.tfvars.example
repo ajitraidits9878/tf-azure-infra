@@ -1,0 +1,21 @@
+# Azure Configuration
+subscription_id = "your-subscription-id"
+tenant_id      = "your-tenant-id"
+location       = "Central US"
+
+# Database Configuration
+postgresql_database_password = "your-secure-password"
+
+# VPN Configuration
+vpn_shared_key = "your-secure-vpn-key"
+
+# Infrastructure Modules Repository Configuration
+# Replace with your actual GitHub repository URL
+infra_modules_repo_url = "git::https://github.com/your-org/terraform-azurerm-rvsales-infra.git"
+
+# Use 'main' for latest, or specify a specific tag/branch for stability
+# Examples:
+# infra_modules_ref = "main"           # Latest from main branch
+# infra_modules_ref = "v1.0.0"         # Specific version tag
+# infra_modules_ref = "feature/update" # Specific branch
+infra_modules_ref = "main" 
